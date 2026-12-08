@@ -1,47 +1,49 @@
-E-commerce Sales Analysis (SQL Project)
+# Northwind Sales Analysis (SQL)
 
-Overview
+## Objective
+Analyse Northwind's order data to find what drives revenue, which customers
+matter most and how reliably orders are shipped.
 
-This project analyzes an e-commerce dataset using SQL (Northwind Database) to extract meaningful business insights related to sales, customers, shipping, and revenue trends.
-
-Tools Used
-
+## Tools Used
 - Microsoft SQL Server (SSMS)
 - Northwind Sample Database
 
-Key Analysis Performed
+## Business Questions
+1. How has revenue changed by month and year?
+2. Who are the top customers and how much do they contribute?
+3. Which customers have never ordered?
+4. Which shipping partner has the fewest late shipments?
+5. Which countries bring in the most revenue?
 
-- Monthly Revenue Trend Analysis
--  Top 5 Customers by Total Sales
-- Customers with No Orders
-- Shipping Performance Analysis
-- Country-wise Sales and Revenue Analysis
-- Customer Total Spending Analysis
-- Year-wise Revenue Analysis
+## Key Findings
+- April 1998 was the highest revenue month, at about 123,799
+- The top 5 customers contribute 33.2% of net revenue, one third of the total
+- 2 customers have never placed an order
+- Federal Shipping has the lowest late-shipment rate, at 3.6%
+- USA (19.4%) and Germany (18.2%) together contribute 37.6% of revenue
 
-Key Insights
+## Recommendations
+- Retain the top 5 customers with loyalty benefits and regular follow-ups
+- Grow sales among other customers to reduce dependence on a few
+- Send a first-order offer to the customers who have never ordered
+- Consider Federal Shipping for time-sensitive orders, after comparing costs
+- Protect the USA and German markets while testing growth in other countries
 
- - Identified top-performing customers contributing maximum revenue
- - Observed monthly and yearly sales trends
- - Detected inactive customers with no orders
- - Compared performance of different shipping partners
- - Analyzed revenue contribution across countries
+## SQL Skills Used
+- Joins (INNER, LEFT)
+- Aggregations and GROUP BY
+- TOP and date functions
+- CASE expressions
+- Common Table Expressions (CTEs)
+- Window functions (ROW_NUMBER, SUM OVER)
 
- Files Included
+## Notes
+- Net revenue is calculated after discounts
+- The data covers only part of 1996 and 1998, so yearly totals
+  are not directly comparable
 
- `SQL_Ecommerce_Project.sql` → Contains all SQL queries used for analysis
+## Files
+- `SQL_Ecommerce_Project.sql`: SQL queries used for the analysis
 
- Conclusion
-
-This project demonstrates strong understanding of SQL concepts including:
-
-- Joins
-- Aggregations
-- Group By & Having
-- Subqueries
-- Business-driven analysis
-
----
-
-Created by Preksha
-
+## Author
+Preksha
